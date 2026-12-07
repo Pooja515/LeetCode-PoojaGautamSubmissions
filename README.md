@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0075-sort-colors](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0075-sort-colors) |
 ## Two Pointers
 |  |
@@ -33,4 +34,12 @@
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0102-binary-tree-level-order-traversal) |
+## Binary Search
+|  |
+| ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0004-median-of-two-sorted-arrays) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0004-median-of-two-sorted-arrays) |
 <!---LeetCode Topics End-->
