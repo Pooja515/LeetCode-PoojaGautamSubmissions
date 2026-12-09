@@ -8,6 +8,7 @@
 | [0011-container-with-most-water](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0011-container-with-most-water) |
 | [0054-spiral-matrix](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0054-spiral-matrix) |
 | [0075-sort-colors](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0075-sort-colors) |
+| [0518-coin-change-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0518-coin-change-ii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -57,4 +58,16 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0054-spiral-matrix) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0518-coin-change-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0518-coin-change-ii) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0518-coin-change-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0518-coin-change-ii) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0518-coin-change-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0518-coin-change-ii) |
 <!---LeetCode Topics End-->
