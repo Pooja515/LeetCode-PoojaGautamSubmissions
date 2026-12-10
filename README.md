@@ -8,12 +8,14 @@
 | [0011-container-with-most-water](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0011-container-with-most-water) |
 | [0054-spiral-matrix](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0054-spiral-matrix) |
 | [0075-sort-colors](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0075-sort-colors) |
+| [0189-rotate-array](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0189-rotate-array) |
 | [0518-coin-change-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0518-coin-change-ii) |
 ## Two Pointers
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0011-container-with-most-water) |
 | [0075-sort-colors](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0075-sort-colors) |
+| [0189-rotate-array](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0189-rotate-array) |
 ## Sorting
 |  |
 | ------- |
@@ -70,4 +72,8 @@
 |  |
 | ------- |
 | [0518-coin-change-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0518-coin-change-ii) |
+## Math
+|  |
+| ------- |
+| [0189-rotate-array](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0189-rotate-array) |
 <!---LeetCode Topics End-->
