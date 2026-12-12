@@ -10,6 +10,7 @@
 | [0057-insert-interval](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0057-insert-interval) |
 | [0075-sort-colors](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0189-rotate-array) |
+| [0229-majority-element-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0229-majority-element-ii) |
 | [0518-coin-change-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0518-coin-change-ii) |
 ## Two Pointers
 |  |
@@ -21,6 +22,7 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0075-sort-colors) |
+| [0229-majority-element-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0229-majority-element-ii) |
 ## Quicksort
 |  |
 | ------- |
@@ -77,4 +79,16 @@
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0189-rotate-array) |
+## Hash Table
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0229-majority-element-ii) |
+## Counting
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0229-majority-element-ii) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
