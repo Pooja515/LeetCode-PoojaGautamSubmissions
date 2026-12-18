@@ -12,6 +12,7 @@
 | [0075-sort-colors](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0189-rotate-array) |
 | [0229-majority-element-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0229-majority-element-ii) |
+| [0496-next-greater-element-i](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0496-next-greater-element-i) |
 | [0518-coin-change-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0518-coin-change-ii) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0918-maximum-sum-circular-subarray) |
 ## Two Pointers
@@ -93,6 +94,7 @@
 | ------- |
 | [0229-majority-element-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0229-majority-element-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0387-first-unique-character-in-a-string) |
+| [0496-next-greater-element-i](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0496-next-greater-element-i) |
 ## Counting
 |  |
 | ------- |
@@ -128,8 +130,13 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0020-valid-parentheses) |
+| [0496-next-greater-element-i](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0496-next-greater-element-i) |
 ## Bracket Sequences
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0020-valid-parentheses) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
