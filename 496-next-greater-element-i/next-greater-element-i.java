@@ -1,30 +1,22 @@
 class Solution {
     public int[] nextGreaterElement(int[] nums1, int[] nums2) {
+        Deque<Integer> st = new ArrayDeque<>();
+        HashMap<Integer,Integer> map = new HashMap<>();
 
-        Deque<Integer> stack = new ArrayDeque<>();
-        Map<Integer, Integer> map = new HashMap<>();
+        int[] ans = new int[nums1.length];
+       
+        for (int i = 0; i < nums2.length; i++) {
 
-        // Find next greater elements in nums2
-        for (int num : nums2) {
-
-            while (!stack.isEmpty() &&
-                   num > stack.peek()) {
-
-                int smaller = stack.pop();
-                map.put(smaller, num);
+            while (!st.isEmpty() && nums2[i] > st.peek()) {
+                map.put(st.pop(), nums2[i]);
             }
 
-            stack.push(num);
+            st.push(nums2[i]);
         }
-
-        // Build answer for nums1
-        int[] ans = new int[nums1.length];
 
         for (int i = 0; i < nums1.length; i++) {
-
-            ans[i] = map.getOrDefault(nums1[i], -1);
+            ans[i] = map.getOrDefault(nums1[i],-1);
         }
-
         return ans;
     }
 }
