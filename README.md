@@ -14,6 +14,7 @@
 | [0229-majority-element-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0229-majority-element-ii) |
 | [0496-next-greater-element-i](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0496-next-greater-element-i) |
 | [0518-coin-change-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0518-coin-change-ii) |
+| [0739-daily-temperatures](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0739-daily-temperatures) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0918-maximum-sum-circular-subarray) |
 ## Two Pointers
 |  |
@@ -131,6 +132,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0020-valid-parentheses) |
 | [0496-next-greater-element-i](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0496-next-greater-element-i) |
+| [0739-daily-temperatures](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0739-daily-temperatures) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -139,4 +141,5 @@
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0496-next-greater-element-i) |
+| [0739-daily-temperatures](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
