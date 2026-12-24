@@ -6,6 +6,7 @@
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0011-container-with-most-water) |
+| [0045-jump-game-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0045-jump-game-ii) |
 | [0048-rotate-image](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0055-jump-game) |
@@ -64,6 +65,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0011-container-with-most-water) |
+| [0045-jump-game-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0055-jump-game) |
 ## Matrix
 |  |
@@ -77,6 +79,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0055-jump-game) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0518-coin-change-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0518-coin-change-ii) |
