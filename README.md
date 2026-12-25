@@ -11,6 +11,7 @@
 | [0054-spiral-matrix](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0055-jump-game) |
 | [0057-insert-interval](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0057-insert-interval) |
+| [0074-search-a-2d-matrix](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0189-rotate-array) |
 | [0229-majority-element-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0229-majority-element-ii) |
@@ -56,6 +57,7 @@
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0074-search-a-2d-matrix](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0074-search-a-2d-matrix) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -72,6 +74,7 @@
 | ------- |
 | [0048-rotate-image](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0054-spiral-matrix) |
+| [0074-search-a-2d-matrix](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0074-search-a-2d-matrix) |
 ## Simulation
 |  |
 | ------- |
