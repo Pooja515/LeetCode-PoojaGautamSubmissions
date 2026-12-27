@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0011-container-with-most-water) |
 | [0045-jump-game-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0045-jump-game-ii) |
@@ -109,6 +110,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0001-two-sum) |
 | [0133-clone-graph](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0133-clone-graph) |
 | [0229-majority-element-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0347-top-k-frequent-elements) |
