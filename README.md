@@ -14,6 +14,7 @@
 | [0057-insert-interval](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0057-insert-interval) |
 | [0074-search-a-2d-matrix](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0075-sort-colors) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0189-rotate-array](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0189-rotate-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0229-majority-element-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0229-majority-element-ii) |
@@ -91,6 +92,7 @@
 | ------- |
 | [0045-jump-game-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0055-jump-game) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0518-coin-change-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0518-coin-change-ii) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0918-maximum-sum-circular-subarray) |
