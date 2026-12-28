@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0011-container-with-most-water) |
+| [0015-3sum](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0015-3sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0045-jump-game-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0045-jump-game-ii) |
 | [0048-rotate-image](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0048-rotate-image) |
@@ -32,11 +33,13 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0011-container-with-most-water) |
+| [0015-3sum](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0189-rotate-array) |
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0075-sort-colors) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0217-contains-duplicate) |
