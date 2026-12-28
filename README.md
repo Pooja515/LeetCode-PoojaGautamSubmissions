@@ -33,6 +33,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0075-sort-colors) |
@@ -102,6 +103,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0005-longest-palindromic-substring) |
 | [0045-jump-game-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0055-jump-game) |
@@ -166,6 +168,7 @@
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0005-longest-palindromic-substring) |
 | [0020-valid-parentheses](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0020-valid-parentheses) |
 | [0387-first-unique-character-in-a-string](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0387-first-unique-character-in-a-string) |
 ## Stack
@@ -214,4 +217,8 @@
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0239-sliding-window-maximum) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
