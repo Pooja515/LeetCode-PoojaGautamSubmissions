@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0011-container-with-most-water) |
+| [0033-search-in-rotated-sorted-array](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0045-jump-game-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0045-jump-game-ii) |
 | [0048-rotate-image](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0053-maximum-subarray) |
@@ -68,6 +69,7 @@
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0033-search-in-rotated-sorted-array](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0074-search-a-2d-matrix](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0074-search-a-2d-matrix) |
 ## Divide and Conquer
 |  |
