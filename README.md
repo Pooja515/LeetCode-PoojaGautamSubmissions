@@ -18,6 +18,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0189-rotate-array](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0189-rotate-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0215-kth-largest-element-in-an-array) |
+| [0217-contains-duplicate](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0238-product-of-array-except-self) |
 | [0347-top-k-frequent-elements](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0347-top-k-frequent-elements) |
@@ -36,6 +37,7 @@
 | ------- |
 | [0075-sort-colors](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0075-sort-colors) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0215-kth-largest-element-in-an-array) |
+| [0217-contains-duplicate](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0347-top-k-frequent-elements) |
 ## Quicksort
@@ -118,6 +120,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0001-two-sum) |
 | [0133-clone-graph](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0133-clone-graph) |
+| [0217-contains-duplicate](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0387-first-unique-character-in-a-string) |
