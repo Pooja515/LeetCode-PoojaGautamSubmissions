@@ -24,6 +24,7 @@
 | [0217-contains-duplicate](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0238-product-of-array-except-self) |
+| [0239-sliding-window-maximum](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0239-sliding-window-maximum) |
 | [0347-top-k-frequent-elements](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0347-top-k-frequent-elements) |
 | [0496-next-greater-element-i](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0496-next-greater-element-i) |
 | [0518-coin-change-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0518-coin-change-ii) |
@@ -145,11 +146,13 @@
 ## Queue
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0239-sliding-window-maximum) |
 | [0387-first-unique-character-in-a-string](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0387-first-unique-character-in-a-string) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0918-maximum-sum-circular-subarray) |
 ## Monotonic Queue
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0239-sliding-window-maximum) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0918-maximum-sum-circular-subarray) |
 ## Depth-First Search
 |  |
@@ -188,6 +191,7 @@
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0215-kth-largest-element-in-an-array) |
+| [0239-sliding-window-maximum](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0239-sliding-window-maximum) |
 | [0347-top-k-frequent-elements](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0347-top-k-frequent-elements) |
 ## Quickselect
 |  |
@@ -202,4 +206,12 @@
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0238-product-of-array-except-self) |
+## Sliding Window
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0239-sliding-window-maximum) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
