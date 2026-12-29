@@ -28,6 +28,7 @@
 | [0238-product-of-array-except-self](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0239-sliding-window-maximum) |
 | [0347-top-k-frequent-elements](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0347-top-k-frequent-elements) |
+| [0435-non-overlapping-intervals](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0435-non-overlapping-intervals) |
 | [0496-next-greater-element-i](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0496-next-greater-element-i) |
 | [0518-coin-change-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0518-coin-change-ii) |
 | [0739-daily-temperatures](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0739-daily-temperatures) |
@@ -51,6 +52,7 @@
 | [0217-contains-duplicate](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0347-top-k-frequent-elements) |
+| [0435-non-overlapping-intervals](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0435-non-overlapping-intervals) |
 ## Quicksort
 |  |
 | ------- |
@@ -95,6 +97,7 @@
 | [0011-container-with-most-water](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0011-container-with-most-water) |
 | [0045-jump-game-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0055-jump-game) |
+| [0435-non-overlapping-intervals](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0435-non-overlapping-intervals) |
 ## Matrix
 |  |
 | ------- |
@@ -115,6 +118,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0152-maximum-product-subarray](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0152-maximum-product-subarray) |
+| [0435-non-overlapping-intervals](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0435-non-overlapping-intervals) |
 | [0518-coin-change-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0518-coin-change-ii) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0918-maximum-sum-circular-subarray) |
 ## Knapsack Problem
