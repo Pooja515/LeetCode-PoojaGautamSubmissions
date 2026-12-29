@@ -145,6 +145,7 @@
 | [0229-majority-element-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0387-first-unique-character-in-a-string) |
+| [0424-longest-repeating-character-replacement](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0496-next-greater-element-i) |
 ## Counting
@@ -185,6 +186,7 @@
 | [0049-group-anagrams](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0076-minimum-window-substring) |
 | [0387-first-unique-character-in-a-string](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0387-first-unique-character-in-a-string) |
+| [0424-longest-repeating-character-replacement](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0438-find-all-anagrams-in-a-string) |
 ## Stack
 |  |
@@ -229,6 +231,7 @@
 | ------- |
 | [0076-minimum-window-substring](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0076-minimum-window-substring) |
 | [0239-sliding-window-maximum](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0239-sliding-window-maximum) |
+| [0424-longest-repeating-character-replacement](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0438-find-all-anagrams-in-a-string) |
 ## Range Minimum/Maximum Query
 |  |
