@@ -132,6 +132,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0049-group-anagrams) |
+| [0076-minimum-window-substring](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0076-minimum-window-substring) |
 | [0133-clone-graph](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0133-clone-graph) |
 | [0217-contains-duplicate](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0229-majority-element-ii) |
@@ -174,6 +175,7 @@
 | [0005-longest-palindromic-substring](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0005-longest-palindromic-substring) |
 | [0020-valid-parentheses](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0049-group-anagrams) |
+| [0076-minimum-window-substring](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0076-minimum-window-substring) |
 | [0387-first-unique-character-in-a-string](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0387-first-unique-character-in-a-string) |
 ## Stack
 |  |
@@ -216,6 +218,7 @@
 ## Sliding Window
 |  |
 | ------- |
+| [0076-minimum-window-substring](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0076-minimum-window-substring) |
 | [0239-sliding-window-maximum](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0239-sliding-window-maximum) |
 ## Range Minimum/Maximum Query
 |  |
