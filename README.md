@@ -11,6 +11,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0045-jump-game-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0045-jump-game-ii) |
 | [0048-rotate-image](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0048-rotate-image) |
+| [0049-group-anagrams](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0055-jump-game) |
@@ -42,6 +43,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0015-3sum) |
+| [0049-group-anagrams](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0075-sort-colors) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0217-contains-duplicate) |
@@ -129,6 +131,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0049-group-anagrams) |
 | [0133-clone-graph](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0133-clone-graph) |
 | [0217-contains-duplicate](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0229-majority-element-ii) |
@@ -170,6 +173,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0005-longest-palindromic-substring) |
 | [0020-valid-parentheses](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0020-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0049-group-anagrams) |
 | [0387-first-unique-character-in-a-string](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0387-first-unique-character-in-a-string) |
 ## Stack
 |  |
