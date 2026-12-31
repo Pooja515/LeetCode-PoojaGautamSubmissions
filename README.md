@@ -9,6 +9,7 @@
 | [0011-container-with-most-water](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0015-3sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0033-search-in-rotated-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0045-jump-game-ii) |
 | [0048-rotate-image](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0049-group-anagrams) |
@@ -39,6 +40,7 @@
 | [0005-longest-palindromic-substring](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0015-3sum) |
+| [0042-trapping-rain-water](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0189-rotate-array) |
 ## Sorting
@@ -112,6 +114,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0005-longest-palindromic-substring) |
+| [0042-trapping-rain-water](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0055-jump-game) |
@@ -192,6 +195,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0042-trapping-rain-water) |
 | [0155-min-stack](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0155-min-stack) |
 | [0496-next-greater-element-i](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0739-daily-temperatures) |
@@ -202,6 +206,7 @@
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0739-daily-temperatures) |
 ## Graph Theory
