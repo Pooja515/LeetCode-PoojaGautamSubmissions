@@ -251,4 +251,12 @@
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0155-min-stack) |
+## Linked List
+|  |
+| ------- |
+| [0021-merge-two-sorted-lists](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0021-merge-two-sorted-lists) |
+## Recursion
+|  |
+| ------- |
+| [0021-merge-two-sorted-lists](https://github.com/Pooja515/LeetCode-PoojaGautamSubmissions/tree/master/0021-merge-two-sorted-lists) |
 <!---LeetCode Topics End-->
